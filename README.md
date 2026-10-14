@@ -3,7 +3,7 @@
 - 🚂 A Boilermaker that is willing to learn and develop strong industry skills.
 - 🤖 Passionate about the Artifical Intelligence & Data industry
 - ⌨️ I’m currently learning about Data Structures & Computer Architecture
-- 💻 I've completed extensive work in Java, Python, JS, Swift, R, React, HTML/CSS.
+- 💻 I've completed extensive work in Java, Python, C, C++, JS, Swift, R, React, HTML/CSS.
 - 🤔 My other interests include political science, finance, international soccer, American football, and tennis.
 
 ## Contact Me
