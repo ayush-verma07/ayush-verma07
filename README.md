@@ -1,10 +1,9 @@
 # Ayush Verma
-## Computer Science Major @Purdue
-- 🚂 A Boilermaker that is willing to learn and develop strong industry skills.
-- 🤖 Passionate about the Artifical Intelligence & Data industry
-- ⌨️ I’m currently learning about Data Structures & Computer Architecture
-- 💻 I've completed extensive work in Java, Python, C, C++, JS, Swift, R, React, HTML/CSS.
-- 🤔 My other interests include political science, finance, international soccer, American football, and tennis.
+## Computer Science Major @ Purdue, Prev SWE Intern @ HiveB2X, Incoming @ American Airlines
+- Passionate about the Software and Augmented/Virtual Reality Industry
+- Currently learning about Data Structures & Computer Architecture
+- I've completed extensive work in Java, Python, C, C++, JS, Swift, R, React, HTML/CSS.
+- My other interests include political science, finance, international soccer, American football, and tennis.
 
 ## Contact Me
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ayushkverma19) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/ayushkv19) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:ayush.verma07@gmail.com) 
