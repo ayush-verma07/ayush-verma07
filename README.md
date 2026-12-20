@@ -1,5 +1,5 @@
 # Ayush Verma
-## Computer Science Major @ Purdue, Prev SWE Intern @ HiveB2X, Incoming @ American Airlines
+## Computer Science Major @ Purdue, Prev SWE Intern @ HiveB2X
 - Passionate about the Software and Augmented/Virtual Reality Industry
 - Currently learning about Data Structures & Computer Architecture
 - I've completed extensive work in Java, Python, C, C++, JS, Swift, R, React, HTML/CSS.
